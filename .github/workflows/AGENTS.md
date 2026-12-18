@@ -1,5 +1,5 @@
 # .github/workflows
 
-Общие правила и команды находятся в [руководстве](../../.agents/guide.md).
+See shared rules and commands in the [project guide](../../.agents/guide.md).
 
-Команды проверки смотри в руководстве по ссылке выше.
+Use the verification commands in the linked guide.
