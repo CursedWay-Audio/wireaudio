@@ -123,3 +123,18 @@ jobs:
 
       - name: Run tests
         run: cargo nextest run --profile ci --workspace
+
+  # The single required status check: every needed job must have succeeded (fail closed).
+  ok:
+    name: CI passed
+    if: always()
+    needs: [link, changes, pr]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: ansromanov/ci-workflows/check-needs@b73c2da14f45d9f8aa6fb18c5ef54699f60da262 # v1.0.1
+        with:
+          needs: ${{ toJSON(needs) }}
+          # `pr` is skipped when the change has no code (path filter).
+          allow-skipped-pr: pr
