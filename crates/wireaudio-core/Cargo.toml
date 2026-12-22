@@ -3,6 +3,7 @@ name = "wireaudio-core"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+publish.workspace = true
 authors.workspace = true
 description = "Core types, lock-free shared-memory multi-client audio bus, and DSP primitives for WireAudio"
 

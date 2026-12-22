@@ -61,9 +61,14 @@ lint:
     cargo fmt --all -- --check
     cargo clippy --workspace --all-targets -- -D warnings
 
-# Run all workspace unit tests
+# Run all workspace unit tests and the tests of the scripts in scripts/
 test:
     cargo test --workspace
+    python3 -B -m unittest discover -s scripts -p 'test_*.py'
+
+# Check licences, advisories and sources of the dependencies (needs cargo-deny)
+deny:
+    cargo deny check
 
 # Clean build artifacts
 clean:

@@ -3,6 +3,7 @@ name = "wireaudio-ui"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+publish.workspace = true
 authors.workspace = true
 description = "macOS Audio MIDI Setup style control center and low-latency audio router for Linux ALSA"
 
