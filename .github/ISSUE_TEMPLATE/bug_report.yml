@@ -1,0 +1,21 @@
+name: Bug report
+description: Audio, routing, device setup or the control center behaves incorrectly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: WireAudio version or commit
+  - type: textarea
+    id: system
+    attributes:
+      label: System
+      description: Distribution, kernel, audio interface and the output of `just doctor`.
+      render: text

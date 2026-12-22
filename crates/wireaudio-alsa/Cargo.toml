@@ -3,6 +3,7 @@ name = "wireaudio-alsa"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+publish.workspace = true
 authors.workspace = true
 description = "Direct low-latency ALSA mmap backend, Scarlett/USB hardware discovery, and .asoundrc registration"
 

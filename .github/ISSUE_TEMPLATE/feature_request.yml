@@ -1,0 +1,10 @@
+name: Feature request
+description: Something WireAudio should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What is needed and why
+    validations:
+      required: true

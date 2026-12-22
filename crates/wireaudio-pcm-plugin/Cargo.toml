@@ -3,6 +3,7 @@ name = "wireaudio-pcm-plugin"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+publish.workspace = true
 authors.workspace = true
 description = "Native ALSA External PCM (ioplug) plugin for zero-copy multi-client routing in Reaper, SoundCraft, and TONE3000"
 
